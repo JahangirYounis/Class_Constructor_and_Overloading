@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Class_Constructor_and_Overloading", "Class_Constructor_and_Overloading\Class_Constructor_and_Overloading.csproj", "{061D871D-9245-4FEE-8041-D6BB5EA8078A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{061D871D-9245-4FEE-8041-D6BB5EA8078A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{061D871D-9245-4FEE-8041-D6BB5EA8078A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{061D871D-9245-4FEE-8041-D6BB5EA8078A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{061D871D-9245-4FEE-8041-D6BB5EA8078A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7C6229A-53E2-4FB0-BF89-2341BAB0A71D}
+	EndGlobalSection
+EndGlobal
